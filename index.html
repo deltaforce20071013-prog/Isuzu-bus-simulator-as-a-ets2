@@ -3,9 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Isuzu Camera App</title>
+    <title>Isuzu 100x100 Test Ground</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #1b2028; }
+      .hud {
+        position: fixed; top: 12px; left: 12px; color: #e2e8f0;
+        font: 13px/1.4 sans-serif; background: rgba(15, 23, 42, 0.75);
+        padding: 8px 12px; border-radius: 8px;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
   </head>
   <body>
-    <h1>Isuzu 360 Camera App</h1>
+    <div class="hud">Sichqoncha: 360° aylantirish | <b>V</b>: FPP / TPP | Xarita: 100×100 m</div>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>
